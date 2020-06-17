@@ -1,5 +1,3 @@
-# Configuration Class
-
 Easily create custom forms to store information that can be accessed anywhere in your code. 
 
 ## Create New Configuration Form
