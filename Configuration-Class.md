@@ -1,6 +1,6 @@
 Easily create custom forms to store information that can be accessed anywhere in your code. 
 
-## Create New Configuration Form
+## Handling A Configuration Form
 
 First load your [form](https://github.com/bobmitch/SeamlessCMS/wiki/Form-Class) JSON.
 ```php
