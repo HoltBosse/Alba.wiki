@@ -4,7 +4,7 @@ Easily create custom forms to store information that can be accessed anywhere in
 
 ## Create New Configuration Form
 
-Creates a SeamlessCMS form (TODO: link to form page) based on your form JSON.
+First load your form(link to form) JSON.
 ```php
 $general_options_form = new Form(CMSPATH . "/admin/forms/general_options.json");
 ```
