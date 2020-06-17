@@ -1,8 +1,8 @@
-Easily create custom forms to store information that can be accessed anywhere in your code. 
+The Configuration class provides a simplified method of storing and retrieving form data in SeamlessCMS without requiring a custom controller/model usually required when using the [Form](https://github.com/bobmitch/SeamlessCMS/wiki/Form-Class) class directly.
 
 ## Handling A Configuration Form
 
-Load [form](https://github.com/bobmitch/SeamlessCMS/wiki/Form-Class) JSON.
+Load form JSON.
 ```php
 $general_options_form = new Form(CMSPATH . "/admin/forms/general_options.json");
 ```
