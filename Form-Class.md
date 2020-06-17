@@ -67,11 +67,12 @@ $submitted = $myform->is_submitted();
 if ($submitted) {
 	// update form with submitted values
 	$myform->set_from_submit();
+        // check validation
 	if ($myform->validate()) {
 		// do something with form data
 	}
 	else {
-		// handle error
+		// handle invalid form
 	}
 }
 ```
