@@ -51,3 +51,9 @@ The following field types ship with the default SeamlessCMS installation: [**TOD
 * Tree
 * Pageselector
 * Image
+
+## Using A Form
+First, create a form object passing the path to the JSON form. If the file is not found, an error will be echo'd and the resulting object will have an empty _fields _property.
+```php
+$general_options_form = new Form(CMSPATH . "/admin/forms/general_options.json");
+```
