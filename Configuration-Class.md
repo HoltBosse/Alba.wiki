@@ -2,7 +2,7 @@ The Configuration class provides a simplified method of storing and retrieving f
 
 ## Handling A Configuration Form
 
-Load form JSON.
+Create Form object and load configuration form JSON.
 ```php
 $general_options_form = new Form(CMSPATH . "/admin/forms/general_options.json");
 ```
