@@ -8,3 +8,5 @@ The template part of the system is a little simpler than WP/Joomla, but with sim
 Tagging is simplified compared to Joomla - there is no hierarchy, for example - but tags are global, and can individually be made available to, or hidden from use on any content type in the system.
 
 The Page/Menu system is designed so that the Pages hierarchy is essentially the sitemap, where the URLs are controlled. The visible menu widgets can then be created in an independent hierarchy from the pages themselves - though a future planned feature will implement a second menu type which will be driven dynamically from a node point in the Pages  structure.
+
+Images are handled a little differently than most CMSs - content creators will be forced to upload via a form that requires accessible tags be entered, and these are then served via an API that creates cached versions of images for whatever use is required (thumbnail, web-friendly etc) via a simple GET API.
