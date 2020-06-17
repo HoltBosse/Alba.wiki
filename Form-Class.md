@@ -31,4 +31,7 @@ Every form is a JSON file with the following two properties:
 }
 ```
 ## Form Fields
-Every field is a sub-class of the Field class in "/core/field.php". A field is an auto-loaded class based on the type in the form JSON. For example, type "Text" will attempt to auto-load the class "Field_Text" in the file "/core/fields/Field_Text.php". New custom fields can easily be created by duplicating an existing class file in "/core/fields" and changing the filename and class definition in the new file.
+Every field is a sub-class of the Field class in "/core/field.php". A field is an auto-loaded class based on the type in the form JSON. For example, type "Text" will attempt to auto-load the class "Field_Text" in the file "/core/fields/Field_Text.php". 
+New custom fields can easily be created by duplicating an existing class file in "/core/fields" and changing the filename and class definition in the new file.
+
+The following
