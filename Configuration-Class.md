@@ -1,7 +1,11 @@
 The Configuration class provides a simplified method of storing and retrieving form data in SeamlessCMS without requiring a custom controller/model usually required when using the [Form](https://github.com/bobmitch/SeamlessCMS/wiki/Form-Class) class directly.
 
+## Retrieving A Configuration Value
+Looks for the form name in the Configurations table, and retrieves the JSON encoded value stored for the matching field. _If values do not exist, or form has not previously been saved to database, the default values used in your form JSON will be used_.
+```php
+$value = Configuration::get_configuration_value (_FORM_NAME_, _FIELD_NAME_);
+```
 ## Handling A Configuration Form
-
 Create Form object and load configuration form JSON.
 ```php
 $general_options_form = new Form(CMSPATH . "/admin/forms/general_options.json");
