@@ -1,7 +1,7 @@
 Create, submit, validate and display simple forms based on a JSON structure. Responsibility for saving/loading permanent data rests with your own controller/code, or you may use the [Configuration](https://github.com/bobmitch/SeamlessCMS/wiki/Configuration-Class) class to easily save/load single form data to the configuration table.
 ## Form JSON
 Every form is a JSON file with the following two properties: 
-* A string called "id". "id" is used for both rendering the form as well as checking server-side submission and validation.
+* A string called "id". "id" is used for both rendering the form as well as checking server-side submission and validation. It has to be unique, at least on the page it is being rendered.
 * An array called "fields". 
 ```json
 {
