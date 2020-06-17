@@ -1,1 +1,1 @@
-Create, submit, validate and display simple forms based on a JSON structure.
+Create, submit, validate and display simple forms based on a JSON structure. Responsibility for saving/loading permanent data rests with the controller/model, or you may use the [Configuration](https://github.com/bobmitch/SeamlessCMS/wiki/Configuration-Class) class to easily save/load single form data to the configuration table.
