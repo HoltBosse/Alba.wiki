@@ -57,7 +57,7 @@ First, create a form object passing the path to the JSON form. If the file is no
 ```php
 $myform = new Form(CMSPATH . "/path/to/form/myform.json");
 ```
-Display the form. Generally this should be inside a form element with appropriate action. The **display_front_end ** function will _not_ render a form element, as forms are typically built up with multiple form objects.
+Display the form. Generally this should be inside a form element with appropriate action. The **display_front_end** function will _not_ render a form element, as forms are typically built up with multiple form objects.
 ```php
 $myform->display_front_end();
 ```
