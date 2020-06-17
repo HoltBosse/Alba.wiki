@@ -32,3 +32,7 @@ if ($submitted) {
 	}
 }
 ```
+Display the form in a view - generally this should be inside a form element with appropriate action.
+```php
+$general_options_form->display_front_end();
+```
