@@ -2,7 +2,7 @@ Create, submit, validate and display simple forms based on a JSON structure. Res
 ## Form JSON
 Every form is a JSON file with the following two properties: 
 * A string called "id". "id" is used for both rendering the form as well as checking server-side submission and validation. It has to be unique, at least on the page it is being rendered.
-* An array called "fields". 
+* An array of field objects called "fields". 
 ```json
 {
 	"id":"testform",
