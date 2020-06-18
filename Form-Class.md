@@ -61,7 +61,7 @@ Display the form. Generally this should be inside a form element with appropriat
 ```php
 $myform->display_front_end();
 ```
-Submit the form.
+Handle form submission:
 ```php
 $submitted = $myform->is_submitted();
 if ($submitted) {
