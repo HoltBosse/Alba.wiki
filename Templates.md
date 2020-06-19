@@ -39,15 +39,15 @@ And secondly, within each area of your simplified layout.php template HTML marku
 
 ## index.php
 
-The main template file. 
+The main template file - a standard PHP/HTML file.
 
-Render the widgets for a given position on the current page:
+To render the widgets for a given position on the current page:
 
 ```php
 <?php CMS::Instance()->render_widgets('POSITION NAME');?>
 ```
 
-Render the main content for the current page:
+To render the main content for the current page:
 
 ```php
 <?php CMS::Instance()->render_controller(); ?>
