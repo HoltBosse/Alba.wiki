@@ -31,7 +31,7 @@ $edit_page_id = CMS::Instance()->edit_page_id;
 $template->positions = JSON::load_obj_from_file(__DIR__ . '/positions.json');
 ```
 
-And secondly, within each area of your simplified layout.php template HTML markup, render the widget placement/management tool in each location:
+And secondly, within each area of your simplified layout.php template HTML markup, render the widget placement/management tool:
 
 ```php
 <?php $template->output_widget_admin('POSITION NAME', $edit_page_id);?>
