@@ -19,6 +19,32 @@ The field can be used in the fields property of a form JSON file like so:
 }
 ```
 
+The repeated form is a regular form similar to this:
+
+```json
+{
+	"id":"testrepeatform",
+	"fields":[
+		{
+			"name":"txt1",
+			"id":"txt1",
+			"type":"Text",
+			"label":"Txt Test 1",
+			"required":true,
+			"description":"Repeatable text fields 1."
+		},
+		{
+			"name":"txt2",
+			"id":"txt2",
+			"type":"Text",
+			"label":"Txt Test 2",
+			"required":false,
+			"description":"Repeatable text fields 2."
+		}
+	]
+}
+```
+
 The fields will be submitted in arrays named after the field names in the repeatable form. The form handler will automatically handle this data server-side using the 'set_from_submit()' function call. eg.
 
 ```php
