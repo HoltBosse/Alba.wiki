@@ -45,6 +45,8 @@ The repeated form is a regular form similar to this:
 }
 ```
 
+### Handling Repeatable Submissions
+
 The fields will be submitted in arrays named after the field names in the repeatable form. The form handler will automatically handle this data server-side using the 'set_from_submit()' function call. eg.
 
 ```php
