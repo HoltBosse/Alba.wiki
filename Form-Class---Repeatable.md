@@ -22,6 +22,7 @@ The field can be used in the fields property of a form JSON file like so:
 The fields will be submitted in arrays named after the field names in the repeatable form. The form handler will automatically handle this data server-side using the 'set_from_submit()' function call. eg.
 
 ```php
+$test_form = new Form('/path/to/testform.json');
 if ($test_form->is_submitted()) {
 	$test_form->set_from_submit();
 	if ($test_form->validate()) {
