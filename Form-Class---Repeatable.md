@@ -4,6 +4,9 @@ The field can be used in the fields property of a form JSON file like so:
 
 ```json
 {
+	"id":"testform",
+	"fields":[
+		{
 			"name":"repeater",
 			"id":"repeater",
 			"type":"Repeatable",
@@ -12,6 +15,8 @@ The field can be used in the fields property of a form JSON file like so:
 			"form_path":"/testrepeatform.json",
 			"description":"Testing repeatable form."
 		}
+	]
+}
 ```
 
 The fields will be submitted in arrays named after the field names in the repeatable form. The form handler will automatically handle this data server-side using the 'set_from_submit()' function call. eg.
