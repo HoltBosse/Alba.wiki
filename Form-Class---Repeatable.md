@@ -52,10 +52,10 @@ $test_form = new Form('/path/to/testform.json');
 if ($test_form->is_submitted()) {
 	$test_form->set_from_submit();
 	if ($test_form->validate()) {
-		$json = $test_form->serialize_json(); // can be used to access all data in repeater easily
-                $repeater = $test_form->get_field_by_name('repeater'); // see form above
-                $sub_forms = $repeater->forms; // sub forms are regular forms
-                $first_repeater_form_json = $sub_forms[0]->serialize_json(); 
+		$json = $test_form->serialize_json(); // all form data including repeater field
+                $repeater = $test_form->get_field_by_name('repeater'); // get just repeater field
+                $sub_forms = $repeater->forms; // access all repeater forms
+                $first_repeater_form_json = $sub_forms[0]->serialize_json(); // get json for first form
         }
 }
 ```
