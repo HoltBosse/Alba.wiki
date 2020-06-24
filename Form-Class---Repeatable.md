@@ -63,5 +63,26 @@ if ($test_form->is_submitted()) {
 If the whole main form JSON is serialized, it will look similar to the following based on our example form above:
 
 ```json
-[{"name":"repeater","value":[{"name":"testrepeatform","value":[{"name":"txt1","value":"test 1"},{"name":"txt2","value":"test 2"}]},{"name":"testrepeatform","value":[{"name":"txt1","value":"test 3"},{"name":"txt2","value":""}]}]}]
+[{
+	"name": "repeater",
+	"value": [{
+		"name": "testrepeatform",
+		"value": [{
+			"name": "txt1",
+			"value": "test 1"
+		}, {
+			"name": "txt2",
+			"value": "test 2"
+		}]
+	}, {
+		"name": "testrepeatform",
+		"value": [{
+			"name": "txt1",
+			"value": "test 3"
+		}, {
+			"name": "txt2",
+			"value": ""
+		}]
+	}]
+}]
 ```
