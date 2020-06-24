@@ -1,0 +1,35 @@
+A Repeatable form field is a special field that allows another form to be used in a repeatable fashion.
+
+The field can be used in the fields property of a form JSON file like so:
+
+```json
+{
+			"name":"repeater",
+			"id":"repeater",
+			"type":"Repeatable",
+			"label":"Testing Repeatable Form",
+			"required":false,
+			"form_path":"/testrepeatform.json",
+			"description":"Testing repeatable form."
+		}
+```
+
+The fields will be submitted in arrays named after the field names in the repeatable form. The form handler will automatically handle this data server-side using the 'set_from_submit()' function call. eg.
+
+```php
+if ($test_form->is_submitted()) {
+	$test_form->set_from_submit();
+	if ($test_form->validate()) {
+		$json = $test_form->serialize_json(); // can be used to access all data in repeater easily
+                $repeater = $test_form->get_field_by_name('repeater'); // see form above
+                $sub_forms = $repeater->forms; // sub forms are regular forms
+                $first_repeater_form_json = $sub_forms[0]->serialize_json(); 
+        }
+}
+```
+
+If the whole main form JSON is serialized, it will look similar to the following based on our example form above:
+
+```json
+[{"name":"repeater","value":[{"name":"testrepeatform","value":[{"name":"txt1","value":"test 1"},{"name":"txt2","value":"test 2"}]},{"name":"testrepeatform","value":[{"name":"txt1","value":"test 3"},{"name":"txt2","value":""}]}]}]
+```
