@@ -41,6 +41,12 @@ And secondly, within each area of your simplified layout.php template HTML marku
 
 The main template file - a standard PHP/HTML file.
 
+To render the CMS <head> element content, use this inside your templates <head>:
+
+```php
+<?php CMS::Instance()->render_head();?>
+```
+
 To render the widgets for a given position on the current page:
 
 ```php
