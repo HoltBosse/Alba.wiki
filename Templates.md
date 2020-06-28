@@ -41,7 +41,7 @@ And secondly, within each area of your simplified layout.php template HTML marku
 
 The main template file - a standard PHP/HTML file.
 
-To render the CMS <head> element content, use this inside your templates <head>:
+To render the CMS HEAD element content, use this _inside_ your templates HEAD element:
 
 ```php
 <?php CMS::Instance()->render_head();?>
