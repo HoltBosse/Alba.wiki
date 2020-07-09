@@ -41,10 +41,10 @@ And secondly, within each area of your simplified layout.php template HTML marku
 
 The main template file - a standard PHP/HTML file.
 
-To render the CMS HEAD element content - such as OpenGraph data, page title, analytics code - use this _inside_ your templates HEAD element:
+To render additional CMS HEAD element content - such as OpenGraph data, page title, analytics code - use this _inside_ your templates HEAD element. The output of head rendering function can be influenced by content controllers such as blog views to change OG/title information.
 
-```php
-<?php CMS::Instance()->render_head();?>
+```html
+<!--CMSHEAD-->
 ```
 
 To render the widgets for a given position on the current page:
