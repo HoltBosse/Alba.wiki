@@ -11,3 +11,7 @@ Features:
 * Custom front-end menus decoupled from Page hierarchy.
 * Accessible images by default, with simple image GET API for auto thumbnails / web friendly sizing etc.
 * SEO / OpenGraph (social media) built-in data options per page.
+
+Can't guarantee an amazing Google PageSpeed score, but if you don't get one, it's not because of this CMS... ;)  
+
+![Gala T Inn Pagerank Speed](https://imgur.com/JZuGhyR)
