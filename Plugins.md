@@ -34,7 +34,7 @@ The plugin_class.php file contains as class which must begin with "Plugin_" and 
 The class must have 2 functions:
 
 1. An init function which attaches the plugin to one or more hooks.
-2. An execution function which performs the plugin functionality - this function can be either and action or a filter, and must be either 'execute_action' or 'execute_filter' - the difference being that filter operates and changes given data, and action performs in isolation.
+2. An execution function which performs the plugin functionality - this function can be either and action or a filter, and must be either 'execute_action' or 'execute_filter' - the difference being that filter operates on and changes given data, and action performs in isolation.
 
 The plugin_class.php file for the core 'Auto Year' plugin is show below:
 
