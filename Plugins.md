@@ -2,7 +2,7 @@ A plugin must be located in a sub-folder of the plugins folder.
 
 A plugin consists of 2 files: **plugin_class.php** and **plugin_config.json**
 
-The plugin_config.json file is used during plugin installation, and at run-time for version/author/description information. It is also the source for any configuration fields that are required for the plugin (if any).
+The plugin_config.json file is used during plugin installation, and at run-time for version/author/description information. It is also the source for any form configuration fields that are required for the plugin (if any).
 
 Show below is plugin-config.json file for the core 'Auto Year' plugin:
 
