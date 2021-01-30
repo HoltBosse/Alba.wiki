@@ -15,8 +15,8 @@ CMS::Instance()->page->title = $new_title;
 Make column visible in back-end controller view - add "list" property to custom_fields.json file:
 ```json
 {
-			"title":"Client",
-			"id":"client",
-			"list":["dod"],
-			"fields":[
+	"title":"Client",
+	"id":"client",
+	"list":["dod"],
+	"fields":[
 ```
