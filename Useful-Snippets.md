@@ -20,3 +20,11 @@ Make column visible in back-end controller view - add "list" property to custom_
 	"list":["dod"],
 	"fields":[
 ```
+Auto filter dropdown for custom field columns in back-end controller view - add "filter" property to custom_fields.json file:
+```json
+{
+			"title":"Client",
+			"id":"client",
+			"list":["dod"],
+			"filters":["dod"],
+```
