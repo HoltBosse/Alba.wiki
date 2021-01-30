@@ -3,6 +3,8 @@
 ## select_options
 Defines the text/value pairs to be shown in the dropdown - see example below
 
+Note - make sure and set the "filter" property to something that will handle the values set in the select_options (e.g. STRING filter for string values)
+
 ## Example
 
 ```
