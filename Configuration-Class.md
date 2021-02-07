@@ -2,6 +2,9 @@ The Configuration class provides a simplified method of storing and retrieving f
 
 ## Retrieving A Configuration Value
 Looks for the form name in the Configurations table, and retrieves the JSON encoded value stored for the matching field. _If values do not exist, or form has not previously been saved to database, the default values used in your form JSON will be used_.
+
+Note: JSON form files must be stored in _/admin/forms_
+
 ```php
 $debug_value = Configuration::get_configuration_value ('general_options', 'debug');
 ```
