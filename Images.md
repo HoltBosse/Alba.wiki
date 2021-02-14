@@ -13,11 +13,13 @@ This contains properties such as filename, dimensions and title/alt tags.
 A standard image element can be rendered easily with these tags using the following method:
 
 ```php
-$img->render('thumb'); 
+$img->render('thumb','optional_classlist_goes_here'); 
 ```
 
-The passed parameter indicates the size of the image. At the time of writing 3 sizes are available:
+The first passed parameter indicates the size of the image. At the time of writing 3 sizes are available:
 
 * original - whatever size the image was uploaded at
 * web - max width of 1920px, reduced at generation time if required
 * thumb - a 250px wide version of the file created dynamically as required
+
+The second optional parameter is the text of class attribute to be rendered in the markup for the image.
