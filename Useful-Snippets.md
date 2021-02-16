@@ -1,5 +1,10 @@
 # Useful Snippets
 
+Create URLs that include top-level sub-folder dynamically:
+```html
+<a target='_blank' href='<?php echo Config::$uripath."/foo/bar";?>'>Baz</a>
+```
+
 Get configuration value:
 ```php
 Configuration::get_configuration_value ('FORM_NAME', 'FORM_VALUE');
