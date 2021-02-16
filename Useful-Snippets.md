@@ -1,7 +1,7 @@
 # Useful Snippets
 
 Create URLs that include top-level sub-folder dynamically:
-```html
+```php
 <a target='_blank' href='<?php echo Config::$uripath."/foo/bar";?>'>Baz</a>
 ```
 
