@@ -1,0 +1,10 @@
+```json
+{
+					"name":"primaryimage",
+					"id":"primaryimage",
+					"type":"Image",
+					"label":"Image",
+					"required":false,
+					"default":0
+				}
+```
