@@ -6,6 +6,7 @@ Every form is a JSON file with the following two properties:
 ```json
 {
 	"id":"testform",
+        "list":["test_text_field"],
 	"fields":[
 		{
 			"name":"test_text_field",
