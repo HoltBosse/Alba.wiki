@@ -4,6 +4,8 @@ A plugin consists of 2 files: **plugin_class.php** and **plugin_config.json**
 
 The plugin_config.json file is used during plugin installation, and at run-time for version/author/description information. It is also the source for any form configuration fields that are required for the plugin (if any).
 
+_Note: All $args passed to your plugin functions are passed as an array. _
+
 Show below is plugin-config.json file for the core 'Auto Year' plugin:
 
 ```json
