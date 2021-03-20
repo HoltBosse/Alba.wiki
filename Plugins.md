@@ -34,7 +34,7 @@ The plugin_class.php file contains as class which must begin with "Plugin_" and 
 The class must have 2 functions:
 
 1. An init function which attaches the plugin to one or more hooks.
-2. An execution function which performs the plugin functionality - this function can be either and action or a filter, and must be either 'execute_action' or 'execute_filter' - the difference being that filter operates on and changes given data, and action performs in isolation.
+2. An execution function which is called by the actions/filters added in the init function.
 
 The plugin_class.php file for the core 'Auto Year' plugin is show below:
 
@@ -44,10 +44,11 @@ defined('CMSPATH') or die; // prevent unauthorized access
 
 class Plugin_core_autoyear extends Plugin {
     public function init() {
-        CMS::add_action("content_ready_frontend",$this); // label, function, priority  
+        CMS::add_action("content_ready_frontend",$this,'replace_year_placeholder'); // label, function, priority  
     }
 
-    public function execute_filter($page_contents, ...$args) {
+    public function replace_year_placeholder($page_contents, ...$args) {
+        // FILTER
         $override_year = $this->get_option('testoption');
         if ($override_year) {
             return str_replace($override_year, date("Y"), $page_contents);
