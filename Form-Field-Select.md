@@ -16,6 +16,7 @@ Note - make sure and set the "filter" property to something that will handle the
 	"label":"Order By",
 	"default":"id",
 	"description":"Set teaser ordering option.",
+        "filter":"STRING",
 	"select_options":[
 		{"text":"ID","value":"id"},
 		{"text":"Ordering","value":"order"},
