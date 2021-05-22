@@ -14,3 +14,5 @@ Displayed above input field when rendered
 Default value of field
 ### description
 Displayed below input field to help give instructions to user
+### save
+True or False - assumed to be true by default. If set to false, allows the field to be used for presentational purposes without saving any data. e.g. Image previews, calculated values based on content id etc. In 'Content' controller admin view 'all' - each listed item's id is made available during rendering via: ```php CMS::Instance()->listing_content_id```
