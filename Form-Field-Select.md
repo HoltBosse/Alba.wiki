@@ -7,7 +7,7 @@ Note - make sure and set the "filter" property to something that will handle the
 
 ## Example
 
-```
+```json
 {
 	"type":"Select",
 	"id":"orderby",
@@ -17,6 +17,7 @@ Note - make sure and set the "filter" property to something that will handle the
 	"default":"id",
 	"description":"Set teaser ordering option.",
         "filter":"STRING",
+        "placeholder":"Please select",
 	"select_options":[
 		{"text":"ID","value":"id"},
 		{"text":"Ordering","value":"order"},
