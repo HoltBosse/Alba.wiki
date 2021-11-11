@@ -26,3 +26,4 @@ Note - make sure and set the "filter" property to something that will handle the
 }
 ```
 
+Note that placeholder is used if the field is set to be required - an empty value option is inserted as the first child of the rendered select element which must be changed to a valid value in order to be submitted.
