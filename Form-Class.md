@@ -36,6 +36,8 @@ Every field is a sub-class of the Field class in "/core/field.php". A field is a
 
 New custom fields can easily be created by duplicating an existing class file in "/core/fields" and changing the filename and class definition in the new file.
 
+All fields can use the 'wrapclass' property to add a given class string to the wrapper of the field. This can be useful when showing forms on the front end where values are pre-populated client-side but still required.
+
 The following field types ship with the default SeamlessCMS installation: [**TODO - link to pages**]
 * Text
 * Textarea
