@@ -80,3 +80,8 @@ if ($submitted) {
 	}
 }
 ```
+
+To get a particular field value:
+```php
+$title = $new_content_type_form->get_field_by_name('title')->default;
+```
