@@ -34,9 +34,9 @@ public $page_size;
 public $filters; // array of tuples where 0=colname and 1=value to match e.g. [['note','test']]
 ```
 
-Once all parameters are set (or defaults are used), call the exec() function of the object. This will return an array of objects, or false if nothing found.
+Once all parameters are set (or defaults are used), call the `exec()` function of the object. This will return an array of objects, or false if nothing found.
 
-The total count of all content items possibly found by the exec function **BEFORE PAGINATION** can be retrieved using the get_count() function. This is useful for showing pagination controls or totals for end-user information.
+The total count of all content items possibly found by the exec function **BEFORE PAGINATION** can be retrieved using the `get_count()` function. This is useful for showing pagination controls or totals for end-user information.
 
 
 
