@@ -3,9 +3,7 @@ A Repeatable form field is a special field that allows another form to be used i
 The field can be used in the fields property of a form JSON file as shown below: Note that the form_path is relative to the root of the SimpleCMS installation.
 
 ```json
-{
-	"id":"testform",
-	"fields":[
+
 		{
 			"name":"repeater",
 			"id":"repeater",
@@ -15,8 +13,8 @@ The field can be used in the fields property of a form JSON file as shown below:
 			"form_path":"/testrepeatform.json",
 			"description":"Testing repeatable form."
 		}
-	]
-}
+	
+
 ```
 
 The repeated form is a regular form similar to this:
