@@ -17,7 +17,8 @@ Will show a calendar input
 	"required":false,
 	"filter":"STRING",
 	"maxlength":255,
-	"input_type":"date"
+	"input_type":"date",
+        "placeholder":"Hello World"
 }
 ```
 
