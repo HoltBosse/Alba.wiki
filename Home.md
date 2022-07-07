@@ -1,4 +1,4 @@
-# Welcome to the SeamlessCMS wiki!
+# Welcome to the Alba wiki!
 A developer-first, end-user-very-close-second Content Management System.
 
 Features:
