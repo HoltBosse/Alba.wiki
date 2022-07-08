@@ -39,4 +39,15 @@ Once all parameters are set (or defaults are used), call the `exec()` function o
 The total count of all content items possibly found by the exec function **BEFORE PAGINATION** can be retrieved using the `get_count()` function. This is useful for showing pagination controls or totals for end-user information.
 
 
+***
 
+Search by custom fields example:
+
+```php
+$content_search = new Content_Search();
+$content_search->type_filter = 2;
+$content_search->page = $cur_page;
+$content_search->filters = [['f_brand','2']]; 
+$all_content = $content_search->exec();
+$content_count = $content_search->get_count();
+```
