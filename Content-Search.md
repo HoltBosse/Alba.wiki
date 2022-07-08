@@ -41,7 +41,7 @@ The total count of all content items possibly found by the exec function **BEFOR
 
 ***
 
-Search by custom fields example:
+### <a name="ex">Search by custom fields example</a>
 
 ```php
 $content_search = new Content_Search();
