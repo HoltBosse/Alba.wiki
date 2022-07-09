@@ -52,3 +52,11 @@ $content_search->filters = [['f_brand','2']];  // note custom fields require f_ 
 $all_content = $content_search->exec();
 $content_count = $content_search->get_count();
 ```
+
+Multiple arrays can be set in the filters array:
+
+```php
+$content_search->filters = [['f_brand','2'],['category',3]]; 
+```
+
+Note: Each tuple added will be _additive_ in nature. More complex boolean login will require a manually create query. 
