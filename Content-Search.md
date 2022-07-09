@@ -60,4 +60,4 @@ Multiple arrays can be set in the filters array:
 $content_search->filters = [['f_brand','2'],['category',3]]; 
 ```
 
-Note: Each tuple added will be _additive_ in nature. More complex boolean login will require a manually create query. 
+Note: Each tuple added will be _additive_ in nature. More complex boolean login will require a manually created query. 
