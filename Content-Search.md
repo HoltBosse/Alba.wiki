@@ -38,7 +38,7 @@ Once all parameters are set (or defaults are used), call the `exec()` function o
 
 The total count of all content items possibly found by the exec function **BEFORE PAGINATION** can be retrieved using the `get_count()` function. This is useful for showing pagination controls or totals for end-user information.
 
-**If no list_fields are set, then _all_ saveable fields are retrieved** (ignore_fields is still honored). It's usually a good idea for performance and consistency reasons to specify the fields required, but omitting list_fields is an option if you know what you are doing.
+**If no list_fields are set, then _all_ saveable fields in the custom_fields.json 'list_fields' property are retrieved** (ignore_fields is still honored).
 
 ***
 
