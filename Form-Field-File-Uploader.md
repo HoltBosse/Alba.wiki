@@ -6,7 +6,7 @@ A form field designed to support the uploading of files. Performs client-side an
 Maximum size in bytes allowed for individual files. Note that php.ini upload_max_filesize will override if it is smaller. May have issues when all files together exceed size of php.ini post_max_size.
 
 ### mime_type
-Accepts only a .json array of strings representing allowed file/mime types for client-side and server-side validation. File extensions are _not_ supported.
+Accepts only a .json array of strings representing allowed file/mime types for client-side and server-side validation. File extensions are _not_ supported. See [common mime types](https://developer.mozilla.org/en-US/docs/Web/HTTP/Basics_of_HTTP/MIME_types/Common_types).
 
 ### Example
 
