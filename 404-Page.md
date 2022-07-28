@@ -13,8 +13,8 @@ echo "<p>Your PHP here. I.E. " . date("l") . " is just not your day.</p>";
 <p>Your HTML here. I.E. Is there a cat on your keyboard?</p>
 ```
 
-## How to Redirect (i.e. How to Bypass Alba/Bob's Design)
-If you want to build a 404 page that lives inside of the rest of the CMS without changing the core (for instance to utilize a dedicated controller or custom template) you can repurpose my_404.php to redirect to a desired page. See the following code for an example of my_404.php that redirects nonsense URL requests to another address. I'm sure there's another way to do this, but this is one of them.
+## How to Redirect Elsewhere (i.e. How to Bypass Alba/Bob's Design)
+If you want to build a 404 page that lives inside of the rest of the CMS without changing the core (for instance to utilize a dedicated controller or custom template) you can repurpose my_404.php to redirect to a desired page. See the following code for an example of my_404.php that redirects nonsense URL requests to another address.
 
 ```
 <?php
