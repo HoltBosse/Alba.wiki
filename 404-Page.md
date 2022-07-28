@@ -20,7 +20,8 @@ If you want to build a 404 page that lives inside of the rest of the CMS without
 <?php
 defined('CMSPATH') or die; // prevent unauthorized access
 
-$redirect_url = "https://www.google.com";
+$redirect_url = "https://www.google.com";      // redirects to google
+$another_redirect_url = "/";                   // redirects to home page
 $redirect_header = "Location: " . $redirect_url;
 header($redirect_header);
 die();  // important for security
