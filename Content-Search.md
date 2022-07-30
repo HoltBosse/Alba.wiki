@@ -49,15 +49,15 @@ $content_search = new Content_Search();
 $content_search->type_filter = 2;
 $content_search->list_fields = ['brand'];
 $content_search->page = $cur_page;
-$content_search->filters = [['f_brand','2']];  // note custom fields require f_ prefix in filters
+$content_search->filters = array('f_brand'=>'2');  // note custom fields require f_ prefix in filters
 $all_content = $content_search->exec();
 $content_count = $content_search->get_count();
 ```
 
-Multiple arrays can be set in the filters array:
+Multiple filters can be set in the filters array:
 
 ```php
-$content_search->filters = [['f_brand','2'],['category',3]]; 
+$content_search->filters = array('f_brand'=>'2', 'category'=>3); 
 ```
 
-Note: Each tuple added will be _additive_ in nature. More complex boolean login will require a manually created query. 
+Note: Each filter added will be _additive_ in nature. More complex boolean logic will require a manually created query. 
