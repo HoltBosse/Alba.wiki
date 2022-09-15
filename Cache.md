@@ -1,6 +1,4 @@
-Simple caching mechanism now in place. For now only used for full-page caching, but helps tremendously on pages where DB calls are a little sluggish but don't have to be immediately up-to-date. (Looking at you Starks).
-
-Speaking of Starks - as well as being the reason I worked on this - they were used for testing too - see https://starks.holtbosselabs.com
+Simple caching mechanism now in place. For now only used for full-page caching, but helps tremendously on pages where DB calls are a little sluggish but don't have to be immediately up-to-date. 
 
 ***
 
