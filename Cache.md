@@ -12,7 +12,7 @@ static $caching = [
 ];
 ```
 
-"type" isn't used yet - but future work will enable either module-only caching, controller-only or a combination. This would enable smaller cache files/storage, and per-entity cache times etc.
+"type" isn't used yet - but future work will enable either widget-only caching, controller-only or a combination. This would enable smaller cache files/storage, and per-entity cache times etc.
 
 "time" - time in minutes max cache time. 
 
