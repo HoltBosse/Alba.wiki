@@ -36,7 +36,7 @@ Auto filter dropdown for custom field columns in back-end controller view - add 
 
 ## gitignore
 
-Quick gitignore template for your Alba (or other!) based projects. Uses a gitinclude pattern.
+Quick gitignore template for your Alba (or other!) based projects. Uses a gitinclude™ pattern.
 
 ```
 # Ignore everything
