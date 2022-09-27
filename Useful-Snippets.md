@@ -33,3 +33,24 @@ Auto filter dropdown for custom field columns in back-end controller view - add 
 			"list":["dod"],
 			"filters":["dod"],
 ```
+
+## gitignore
+
+Quick gitignore template for your Alba (or other!) based projects. Uses a gitinclude pattern.
+
+```
+# Ignore everything
+*
+# But descend into directories
+!*/
+# Recursively allow files under subtree
+!/templates/TEMPLATENAMEGOESHERE/**
+!/user_classes/**
+!.gitignore
+!README.md
+
+# example plugins/widgets/controllers
+# !/plugins/core_clientsave/**
+# !/widgets/list_content/**
+# !/controllers/florist/**
+```
