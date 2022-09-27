@@ -1,4 +1,4 @@
-# Useful Snippets
+## Useful Snippets
 
 Create URLs that include top-level sub-folder dynamically:
 ```php
