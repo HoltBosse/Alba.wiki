@@ -14,4 +14,4 @@ Features:
 
 Can't guarantee an amazing Google PageSpeed score, but if you don't get one, it's not because of this CMS... ;)  
 
-![Gala T Inn Pagerank Speed](https://gala-t-inn.com/pagerank.png)
+![image](https://user-images.githubusercontent.com/23583515/192791360-ee7c029e-af31-4c09-9364-2c5e6fc1fcb5.png)
