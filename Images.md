@@ -34,3 +34,11 @@ The fourth (optional) parameter is an array with the following possible keys:
 * q = quality (e.g. 75) - default is 70
 * w = width (will supersede the size url segment if it is given) - default is 'web'
 * loading = should be either 'lazy' or 'eager' depending on use-case - default is lazy
+
+## In One Line
+
+If you want a one-liner for image rendering you can use parenthesis like so:
+
+```php
+$img = (new Image($image_id))->render();
+```
