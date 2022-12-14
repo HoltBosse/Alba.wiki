@@ -1,12 +1,8 @@
 Core controllers are controllers which take priority over any controller called by a page in the system.
 
-For example, SeamlessCMS ships with a core controller called "image", and whenever the first segment of a URL matches the word "image", the image core controller is called.
+For example, Alba ships with a core controller called "image", and whenever the first segment of a URL matches the word "image", the image core controller is called.
 
-Custom core controllers can be added to the system by added an array containing the controller folder name(s) in the main config.php file. e.g.
-
-```php
-static $user_core_controllers = ["myapicontroller"];
-```
+Custom core controllers can be added to the system simply by making a folder in /core/controllers with the desired uri segment and a file inside called controller.php
 
 The controller name must match both the name of the custom controller folder as well as the first segment of the URL. Custom core controller folders must be located inside the core/controllers folder.
 
