@@ -24,6 +24,23 @@ True or False - assumed to be true by default. If set to false, allows the field
 ```
 Common for text inputs that should be hidden from rendering.
 
+### logic
+
+Visibility of fields can be dictated by values of other form fields on the page. Using the following logic property in the field's JSON:
+
+```json
+"logic":[
+	[
+		{
+			"field": "logic1",
+			"test": "==",
+			"value": "pdf"
+		}
+	]
+]
+```
+The logic field itself is and array of arrays, where each 'top level' array is an 'or'. Each inner array is an array of 'ands'.
+
 # Unique Form Field Examples
 
 ## Contentselector
