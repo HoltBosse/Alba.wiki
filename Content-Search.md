@@ -47,6 +47,7 @@ The total count of all content items possibly found by the exec function **BEFOR
 ```php
 $content_search = new Content_Search();
 $content_search->type_filter = 2;
+$content_search->published_only = true;
 $content_search->list_fields = ['brand'];
 $content_search->page = $cur_page;
 $content_search->filters = array('f_brand'=>'2');  // note custom fields require f_ prefix in filters
