@@ -1,10 +1,8 @@
-A plugin must be located in a sub-folder of the plugins folder.
-
 A plugin consists of 2 files: **plugin_class.php** and **plugin_config.json**
 
-The plugin_config.json file is used during plugin installation, and at run-time for version/author/description information. It is also the source for any form configuration fields that are required for the plugin (if any).
+# plugin_config.json
 
-_Note: All $args passed to your plugin functions are passed as an array._
+The plugin_config.json file is used during plugin installation, and at run-time for version/author/description information. It is also the source for any form configuration fields that are required for the plugin (if any).
 
 Show below is plugin-config.json file for the core 'Auto Year' plugin:
 
@@ -31,6 +29,8 @@ Show below is plugin-config.json file for the core 'Auto Year' plugin:
 }
 ```
 
+# plugin_class.php
+
 The plugin_class.php file contains as class which must begin with "Plugin_" and the remainder of which must mirror the directory in which it is located.
 
 The class must have 2 functions:
@@ -39,6 +39,8 @@ The class must have 2 functions:
 2. An execution function which is called by the actions/filters added in the init function.
 
 The plugin_class.php file for the core 'Auto Year' plugin is show below:
+
+_Note: All $args passed to your plugin functions are passed as an array._
 
 ```php
 <?php
