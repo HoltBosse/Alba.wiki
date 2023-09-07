@@ -15,15 +15,15 @@ Show below is plugin-config.json file for the core 'Auto Year' plugin:
         "version":"1.0",
         "author":"Bob Mitchell",
         "website":"https://bobmitch.com",
-	"fields":[
+        "fields":[
 		{
-			"name":"testoption",
-			"id":"testoption",
-			"type":"Text",
-                        "label":"Text to replace with year",
-                        "default":"{YEAR}",
-                        "required":false,
-                        "description":"If left empty, default value of {YEAR} will be used."
+            "name":"testoption",
+            "id":"testoption",
+            "type":"Text",
+            "label":"Text to replace with year",
+            "default":"{YEAR}",
+            "required":false,
+            "description":"If left empty, default value of {YEAR} will be used."
 		}
 	]
 }
@@ -38,9 +38,30 @@ The class must have 2 functions:
 1. An init function which attaches the plugin to one or more hooks.
 2. An execution function which is called by the actions/filters added in the init function.
 
-The plugin_class.php file for the core 'Auto Year' plugin is show below:
+## init
+
+Inside your init function should be lines as follows
+
+```php
+CMS::add_action("content_ready_frontend",$this,'replace_year_placeholder'); // label, function, priority
+```
+
+* `"content_ready_frontend"`: the name of the hook you are subscribing to
+* `$this`: reference to the current class
+* `'replace_year_placeholder'`: the function in your plugin that will be handling this hook
+
+## execution function
+
+depending on your type of hook (see hooks page for more information), it will have two(action) or three(filter) params. 
+filter hooks expect data to be returned back.
 
 _Note: All $args passed to your plugin functions are passed as an array._
+
+you should not use `...$args` in your function, else to access the params passed in you will have to do `$args[0][index_of_argument]`
+
+## example
+
+The plugin_class.php file for the core 'Auto Year' plugin is show below:
 
 ```php
 <?php
@@ -63,6 +84,3 @@ class Plugin_core_autoyear extends Plugin {
     }
 }
 ```
-
-
-
