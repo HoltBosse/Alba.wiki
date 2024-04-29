@@ -108,6 +108,9 @@ A field that can target a specified _non-repeatable_ field to check for certain 
 
 ### Additional Arguments
 
+### fieldname (required)
+The 'name' of the field that this anti-spam field should be checking. To check multiple fields, use multiple instances of this Antispam field.
+
 ### blacklist_location (optional - defaults to /blacklist.txt - required if use_blacklist is set to true)
 Path of a text file relative to CMS root containing list of blacklisted words.
 
