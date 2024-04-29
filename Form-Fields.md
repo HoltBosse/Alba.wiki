@@ -103,6 +103,28 @@ Will show a calendar input.
 }
 ```
 
+## Antispam
+A field that can target a specified _non-repeatable_ field to check for certain characteristics to determine validity for anti-spam purposes
+
+### Additional Arguments
+
+### blacklist_location (optional - defaults to /blacklist.txt - required if use_blacklist is set to true)
+Path of a text file relative to CMS root containing list of blacklisted words.
+
+### use_blacklist (optional - defaults to false)
+Boolean to indicate use of blacklist
+
+### block_urls (optional - defaults to false)
+Boolean to indicate checking target field for URL
+
+### charset_check (optional - defaults to false)
+Boolean to indicate checking for cyrillic characters
+
+### fake_thanks_url (optional)
+If passed will redirect to a fake success page that may help bots believe that they were successful.
+
+***
+
 ## File Uploader
 A form field designed to support the uploading of files. Performs client-side and server-side validation of those files on submit.
 
