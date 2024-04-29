@@ -123,6 +123,18 @@ Boolean to indicate checking for cyrillic characters
 ### fake_thanks_url (optional)
 If passed will redirect to a fake success page that may help bots believe that they were successful.
 
+#### Example
+```
+{
+	"name":"antispam",
+	"type":"Antispam",
+	"use_blacklist":true,
+	"charset_check":true,
+	"block_urls":true,
+	"blacklist_location":"/admin/controllers/home/views/default/blacklist.txt",
+	"fieldname":"testfield"
+}
+```
 ***
 
 ## File Uploader
