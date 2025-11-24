@@ -1,7 +1,5 @@
 - [Home](https://github.com/holtbosse/alba/wiki)
 
-# Alba
-
 ## Installation & Configuration
 
 - [🔧 How to Install](https://github.com/holtbosse/alba/wiki/Install)
