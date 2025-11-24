@@ -39,3 +39,7 @@
 ### Plugins
 
 - [Overview](https://github.com/holtbosse/alba/wiki/Plugins)
+
+## Admin Interface
+
+- Guides: https://alba.holtbosse.com/
