@@ -1,1 +1,1 @@
-Run `./vendor/bin/alba init` in the terminal. Following the prompts will set up a .env file, database tables, and basic project schafold
+Run `./vendor/bin/alba init` in the terminal. Following the prompts will set up a .env file, database tables, and basic project scaffold
