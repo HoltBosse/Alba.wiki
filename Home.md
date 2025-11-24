@@ -2,7 +2,6 @@
 A developer-first, end-user-very-close-second Content Management System.
 
 Features:
-* Simple custom content type creation. Select new content type option in admin -> edit JSON form fields. Done.
 * Update / create new custom content fields at any time without requiring database changes.
 * Simple template system: PHP. ;) 
 * Flexible widget placement - global position with per-page visibility + per page position overrides.
