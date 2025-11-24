@@ -40,4 +40,4 @@ Hook::execute_hook_filters('verify_user_filter', $data, $additional_params);
 * `$data`: A single argument that is passed to plugins subscribed to the hook
 * `$additional_params`: is as many other arguments you want want to pass over to plugins subscribed to this hook
 
-See the plugins page for how to listen/subscribe to these hooks
+See the [plugins page](https://github.com/holtbosse/alba/wiki/Plugins) for how to listen/subscribe to these hooks

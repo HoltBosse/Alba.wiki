@@ -1,22 +1,22 @@
-Retrieving multiple content items, searching, pagination, and filtering are all done with the Content_Search class.
+Retrieving multiple content items, searching, pagination, and filtering are all done with the ContentSearch class.
 
 This class is used internally on the admin side for all content retrieval functionality. Here is how it is used in the content view area:
 
 ```php
-$content_search = new Content_Search();
+$ContentSearch = new ContentSearch();
 
-$content_search->searchtext = $search;
-$content_search->type_filter = $content_type_filter;
-$content_search->page = $cur_page;
+$ContentSearch->searchtext = $search;
+$ContentSearch->type_filter = $content_type_filter;
+$ContentSearch->page = $cur_page;
 if ($order_by) {
-	$content_search->order_by = "ordering";
-	$content_search->order_direction = "ASC";
-	$content_search->page_size = 99999999; // silly large number
-	$content_search->page = 1; // always one for ordering view
+	$ContentSearch->order_by = "ordering";
+	$ContentSearch->order_direction = "ASC";
+	$ContentSearch->page_size = 99999999; // silly large number
+	$ContentSearch->page = 1; // always one for ordering view
 }
 
-$all_content = $content_search->exec();
-$content_count = $content_search->get_count();
+$all_content = $ContentSearch->exec();
+$content_count = $ContentSearch->get_count();
 ```
 
 Publicly accessible properties can be set before the exec() function is called:
@@ -45,20 +45,20 @@ The total count of all content items possibly found by the exec function **BEFOR
 ### <a name="ex">Search by custom fields example</a>
 
 ```php
-$content_search = new Content_Search();
-$content_search->type_filter = 2;
-$content_search->published_only = true;
-$content_search->list_fields = ['brand'];
-$content_search->page = $cur_page;
-$content_search->filters = array('f_brand'=>'2');  // note custom fields require f_ prefix in filters
-$all_content = $content_search->exec();
-$content_count = $content_search->get_count();
+$ContentSearch = new ContentSearch();
+$ContentSearch->type_filter = 2;
+$ContentSearch->published_only = true;
+$ContentSearch->list_fields = ['brand'];
+$ContentSearch->page = $cur_page;
+$ContentSearch->filters = ['brand'=>'2'];
+$all_content = $ContentSearch->exec();
+$content_count = $ContentSearch->get_count();
 ```
 
 Multiple filters can be set in the filters array:
 
 ```php
-$content_search->filters = array('f_brand'=>'2', 'category'=>3); 
+$ContentSearch->filters = ['brand'=>'2', 'category'=>3]; 
 ```
 
 Note: Each filter added will be _additive_ in nature. More complex boolean logic will require a manually created query. 

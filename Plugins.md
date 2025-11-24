@@ -1,4 +1,4 @@
-A plugin consists of 2 files: **plugin_class.php** and **plugin_config.json**
+A plugin consists of 2 files: **pluginname.php** and **plugin_config.json**
 
 # plugin_config.json
 
@@ -9,7 +9,7 @@ Show below is plugin-config.json file for the core 'Auto Year' plugin:
 ```json
 {
 	"title":"Auto Year",
-	"location":"core_autoyear",
+	"location":"AutoYear",
 	"id":"auto_year_options",
         "description":"Replaces anything matching your string of choice in CMS front-end output with current year. Defaults to {YEAR}",
         "version":"1.0",
@@ -29,9 +29,9 @@ Show below is plugin-config.json file for the core 'Auto Year' plugin:
 }
 ```
 
-# plugin_class.php
+# pluginname.php
 
-The plugin_class.php file contains as class which must begin with "Plugin_" and the remainder of which must mirror the directory in which it is located.
+The pluginname.php file contains as class which must be the pluginname.
 
 The class must have 2 functions:
 
@@ -61,26 +61,4 @@ you should not use `...$args` in your function, else to access the params passed
 
 ## example
 
-The plugin_class.php file for the core 'Auto Year' plugin is show below:
-
-```php
-<?php
-defined('CMSPATH') or die; // prevent unauthorized access
-
-class Plugin_core_autoyear extends Plugin {
-    public function init() {
-        CMS::add_action("content_ready_frontend",$this,'replace_year_placeholder'); // label, function, priority  
-    }
-
-    public function replace_year_placeholder($page_contents, ...$args) {
-        // FILTER
-        $override_year = $this->get_option('testoption');
-        if ($override_year) {
-            return str_replace($override_year, date("Y"), $page_contents);
-        }
-        else {
-            return str_replace('{YEAR}', date("Y"), $page_contents);
-        }
-    }
-}
-```
+See https://github.com/HoltBosse/Alba/tree/master/src/Plugins/AutoYear for a simple example

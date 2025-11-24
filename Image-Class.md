@@ -13,7 +13,7 @@ This contains properties such as filename, dimensions and title/alt tags.
 A standard image element can be rendered easily with these tags using the following method:
 
 ```php
-$img->render('thumb','foo', true, ['fmt=>'webp','loading'=>'eager']); 
+$img->render('thumb','foo', true, ['fmt'=>'webp','loading'=>'eager']); 
 ```
 
 The first passed parameter indicates the size of the image. At the time of writing 3 sizes are available:

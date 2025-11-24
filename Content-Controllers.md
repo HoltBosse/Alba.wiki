@@ -1,0 +1,1 @@
+See https://github.com/HoltBosse/Alba/tree/master/src/controllers/basic_article for an example.
